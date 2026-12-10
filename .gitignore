@@ -1,0 +1,29 @@
+# Python / Packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+ENV/
+
+# Testing & Linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local Market Data Cache
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db

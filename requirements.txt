@@ -1,0 +1,10 @@
+# Cross-platform runtime dependencies for Streamlit Community Cloud
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.12.0
+scikit-learn>=1.4.0
+yfinance>=0.2.40
+pyarrow>=15.0.0
+plotly>=5.20.0
+streamlit>=1.50.0
+.
