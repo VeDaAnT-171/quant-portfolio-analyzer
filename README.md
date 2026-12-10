@@ -1,10 +1,13 @@
 # Quant Portfolio Return & Risk Analyzer
 
+[![CI](https://github.com/VeDaAnT-171/quant-portfolio-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/VeDaAnT-171/quant-portfolio-analyzer/actions/workflows/ci.yml)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://quant-portfolio-analyzer-dcysbhqjfbs3qj7fmzikmo.streamlit.app/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![Lint: Ruff](https://img.shields.io/badge/lint-ruff-261230.svg)](https://github.com/astral-sh/ruff)
 [![Tests: Pytest](https://img.shields.io/badge/tests-pytest-0A9EDC.svg)](https://docs.pytest.org/)
-[![UI: Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+**[Live Interactive Dashboard →](https://quant-portfolio-analyzer-dcysbhqjfbs3qj7fmzikmo.streamlit.app/)**
 
 A production-grade quantitative portfolio analytics Python package (`quant_analyzer`) and decoupled institutional Streamlit dashboard (`app/dashboard.py`) for simulating drifting multi-asset portfolios, decomposing Euler & benchmark risk, computing tail risk (VaR/CVaR/Cornish-Fisher), running Ledoit-Wolf mean-variance & risk-parity optimization, and stress testing historical drawdowns.
 
@@ -113,7 +116,7 @@ Subject to $\sum_i w_i = 1$ and $0 \le w_i \le w_{\max}$, SLSQP solves:
 ### 1. Installation
 
 ```bash
-git clone https://github.com/<your-username>/quant-portfolio-analyzer.git
+git clone https://github.com/VeDaAnT-171/quant-portfolio-analyzer.git
 cd quant-portfolio-analyzer
 python -m venv .venv
 # Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
